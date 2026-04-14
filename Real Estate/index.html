@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxeHome | Real Estate</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">
+        <img
+          src="Images/ka-ho-ng--jE7RytPywg-unsplash.jpg"
+          width="30"
+        />HeskayHome
+      </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Properties</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#" class="btn-contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Welcome to HeskayHome</h1>
+        <p>Safe, clean and Relaxing Environment.</p>
+      </div>
+    </header>
+
+    <section class="properties">
+      <h2>Featured Listings</h2>
+      <div class="property-grid" id="propertyGrid"></div>
+    </section>
+    <section class="about-section" id="about">
+      <div class="about-container">
+        <div class="about-text">
+          <h2>About HeskayHome</h2>
+          <p>
+            "Welcome to the family. At HeskayHome, we believe that every
+            neighborhood has a story, and we want to help you write your next
+            chapter. Born from a passion for community and local architecture,
+            our team treats every client like a neighbor. We pride ourselves on
+            deep local roots and an honest, 'no-pressure' approach to finding
+            the space where your best memories will be made."
+          </p>
+        </div>
+        <div class="about-image">
+          <img
+            src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=600&q=80"
+            alt="Our Office"
+          />
+        </div>
+      </div>
+    </section>
+    <section class="services">
+      <div class="section-header">
+        <h2>Our Specialized Services</h2>
+        <p>
+          Whether you're moving in or moving on, we make the process effortless.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>Buy a Home</h3>
+          <p>
+            Find your place with an immersive photo experience and the most
+            listings, including things you won’t find anywhere else.
+          </p>
+          <a href="#" class="service-link">Browse Homes →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">💰</div>
+          <h3>Sell a Home</h3>
+          <p>
+            No matter what path you take to sell your home, we can help you
+            navigate a successful sale from start to finish.
+          </p>
+          <a href="#" class="service-link">See Options →</a>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">🔑</div>
+          <h3>Rent a Home</h3>
+          <p>
+            We’re creating a seamless online experience – from shopping on the
+            largest rental network, to applying, to paying rent.
+          </p>
+          <a href="#" class="service-link">Find Rentals →</a>
+        </div>
+      </div>
+    </section>
+    <section class="testimonials" id="testimonials">
+      <div class="section-header">
+        <h2>What Our Clients Say</h2>
+        <p>Real stories from homeowners who found their perfect match.</p>
+      </div>
+
+      <div class="testimonial-container">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">
+            "HeskayHome made selling our condo effortless. We got an offer above
+            asking price within just four days of listing!"
+          </p>
+          <div class="client-info">
+            <img src="https://i.pravatar.cc/150?u=1" alt="Sarah Johnson" />
+            <div>
+              <h4>Sarah Johnson</h4>
+              <span>Home Seller</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">
+            "As a first-time buyer, I was nervous. My agent was patient,
+            knowledgeable, and found me a hidden gem in the city."
+          </p>
+          <div class="client-info">
+            <img src="https://i.pravatar.cc/150?u=2" alt="Michael Chen" />
+            <div>
+              <h4>Michael Chen</h4>
+              <span>First-time Buyer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">
+            "The professionalism and market data provided were top-notch. I
+            highly recommend them for any luxury investments."
+          </p>
+          <div class="client-info">
+            <img src="https://i.pravatar.cc/150?u=5" alt="Emma Davis" />
+            <div>
+              <h4>Emma Davis</h4>
+              <span>Property Investor</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="site-footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <h2 class="logo">HeskayHome</h2>
+          <p>
+            Your trusted partner in finding the perfect property. Excellence in
+            service, integrity in every deal.
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <h3>Quick Links</h3>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#">Properties</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h3>Contact Us</h3>
+          <form id="contactForm">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea
+              placeholder="How can we help you?"
+              rows="3"
+              required
+            ></textarea>
+            <button type="submit" class="btn-submit">Send Message</button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 HeskayHome Real Estate. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
